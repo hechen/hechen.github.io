@@ -1,85 +1,111 @@
 ---
-title: 'Stash — Clipboard Tape — Support'
+title: 'Stash: Codes, Dates & Places — Support'
 type: 'apps'
 url: '/apps/stash/support.html'
-description: 'Help with Stash’s tape, lifting text, stacks, keyboard, backups, and Stash Plus.'
-image: '/assets/icons/stash-tape.png'
+description: 'Help with Stash: pasting a message, using what Stash finds, Finds, the keyboard, Stash Plus, backups and reporting a problem.'
+image: '/assets/icons/stash-finds.png'
 comments: false
 ---
 
 <article lang="en" class="max-w-3xl space-y-8">
   <header class="space-y-5">
     <nav class="flex flex-wrap gap-x-6 gap-y-2" aria-label="Stash pages">
-      <a class="inline-block py-2 underline underline-offset-4" href="/apps/stash/">Stash — Clipboard Tape</a>
+      <a class="inline-block py-2 underline underline-offset-4" href="/apps/stash/">Stash: Codes, Dates &amp; Places</a>
       <a class="inline-block py-2 underline underline-offset-4" href="/apps/stash/privacy.html">Privacy policy</a>
     </nav>
     <h1>Stash support.</h1>
-    <p class="text-lg">Capture text, lift the useful pieces, and keep them for later. These instructions cover the iPhone and iPad app.</p>
+    <p class="text-lg">Paste a message and use the parts: codes, tracking numbers, dates, addresses, phone numbers, links and email addresses. These instructions cover the iPhone and iPad app.</p>
     <p><a class="inline-block py-2 underline underline-offset-4" href="mailto:chen.he@icloud.com?subject=Stash%20Support">Email chen.he@icloud.com</a></p>
+    <nav class="flex flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="On this page">
+      <a class="underline underline-offset-4" href="#start">Get started</a>
+      <a class="underline underline-offset-4" href="#actions">Actions</a>
+      <a class="underline underline-offset-4" href="#finds">Finds</a>
+      <a class="underline underline-offset-4" href="#pick">Pick words</a>
+      <a class="underline underline-offset-4" href="#keyboard">Keyboard</a>
+      <a class="underline underline-offset-4" href="#plus">Stash Plus</a>
+      <a class="underline underline-offset-4" href="#data">Backups</a>
+      <a class="underline underline-offset-4" href="#contact">Report a problem</a>
+    </nav>
   </header>
 
-  <section id="capture" class="space-y-4" aria-labelledby="capture-title">
-    <h2 id="capture-title">Put text on the tape</h2>
-    <p>Copy text in another app, then tap <strong>Paste</strong> at the bottom of Stash’s tape. You can also write a clip or choose Stash in another app’s share sheet. If Stash is missing, open the share sheet’s app list and add it to your favorites.</p>
-    <p><strong>Settings → Capture when I open Stash</strong> is optional. When enabled, Stash checks the clipboard as the app becomes active, subject to iOS paste permissions. It does not continuously monitor other apps’ clipboards in the iOS background.</p>
-  </section>
-
-  <section id="lift" class="space-y-4" aria-labelledby="lift-title">
-    <h2 id="lift-title">Lift and reuse pieces of text</h2>
+  <section id="start" class="space-y-4" aria-labelledby="start-title">
+    <h2 id="start-title">Get started: paste a message</h2>
     <ol class="list-decimal space-y-3 pl-6">
-      <li>Tap a text clip to loosen it in place. Holding a clip opens its context menu.</li>
-      <li>Use <strong>Loosen by</strong> to choose <strong>Words</strong>, <strong>Sentences</strong>, or <strong>Lines</strong>, or use <strong>Found</strong> for recognized details when available. Tap pieces or drag across them to build a selection. Use <strong>Select text</strong> for a manual selection.</li>
-      <li>Tap the lifted-piece count to review your selection. With multiple pieces, choose <strong>Join with</strong> and check the <strong>Copies as</strong> preview. Use <strong>Copy</strong> or <strong>Share</strong>, save the result as one clip, split it into separate clips, or add it to a stack.</li>
+      <li>Copy a message in another app: an order email, a booking, a text with an address or a time.</li>
+      <li>Open Stash and tap <strong>Paste</strong>.</li>
+      <li>The details Stash found appear at the top of the screen under <strong>In your last copy</strong>, each with a button for what to do with it.</li>
     </ol>
-    <p>Lifting does not change the original clip. <strong>Settings → Keep the original when splitting</strong> controls whether the source remains on the tape after a split. On iPad, you can drag selected pieces into another app or onto a stack.</p>
+    <p>You can also choose Stash in another app’s Share Sheet, or write a message yourself. If Stash is missing from the Share Sheet, open the sheet’s app list and add it to your favorites.</p>
+    <p><strong>Settings → Capture when I open Stash</strong> is optional. When it’s on, Stash checks the clipboard as the app opens, subject to iOS paste permissions. Stash doesn’t watch what you copy in other apps.</p>
   </section>
 
-  <section id="stacks" class="space-y-4" aria-labelledby="stacks-title">
-    <h2 id="stacks-title">Organize clips on the shelf</h2>
-    <p>Use <strong>Shelve</strong> to keep clips in a stack. Open <strong>Shelf</strong> to browse stacks, or create one with <strong>New stack</strong>. Search finds saved text. <strong>Select clips</strong> lets you copy, share, shelve, join, or delete several clips together.</p>
-    <p>Open <strong>Settings → Keep the tape for</strong> to configure history cleanup. <strong>Forever</strong> is the default. Review the cleanup preview before applying a shorter period. Organized or pinned clips are protected; exported backups are separate copies.</p>
+  <section id="actions" class="space-y-4" aria-labelledby="actions-title">
+    <h2 id="actions-title">Use what Stash finds</h2>
+    <p>Tap anywhere on a row to copy just that value. The button beside it does the obvious next thing:</p>
+    <ul class="list-disc space-y-2 pl-6">
+      <li><strong>Maps</strong> opens an address in Apple Maps.</li>
+      <li><strong>Add to Calendar</strong> opens the system’s new-event sheet with the title, time and message filled in. Nothing is added unless you tap <strong>Add</strong>. Stash doesn’t need access to your calendars for this. Dates that have already passed are offered as Copy.</li>
+      <li><strong>Track</strong> opens the UPS or USPS tracking page. Numbers whose carrier Stash can’t tell for sure are offered as Copy, so you never land on the wrong carrier’s site.</li>
+      <li><strong>Call</strong>, <strong>Email</strong> and <strong>Open</strong> start a call, a new email or a web page.</li>
+      <li><strong>Copy</strong> is offered for codes, file paths and anything else.</li>
+    </ul>
+    <p>Hold a row for <strong>Copy</strong>, its action, <strong>Share</strong> and <strong>Show the clip</strong>, which shows the message it came from.</p>
+    <p>Stash never rewrites a value: what you copy is exactly what was written. Don’t want a kind of detail marked? Turn it off in <strong>Settings → Mark what Stash finds</strong>.</p>
+  </section>
+
+  <section id="finds" class="space-y-4" aria-labelledby="finds-title">
+    <h2 id="finds-title">Finds</h2>
+    <p>Tap <strong>Finds</strong> at the top of the screen (in the sidebar on iPad) to see the values from your recent saved messages, grouped by kind: codes, tracking numbers, dates and times, places, phone numbers, links and email addresses. Search by the value, by its kind or by the app it came from.</p>
+    <p>A value you’ve saved more than once is listed once, from the newest message. Finds reads your 300 most recent messages; older ones remain searchable on the main list.</p>
+  </section>
+
+  <section id="pick" class="space-y-4" aria-labelledby="pick-title">
+    <h2 id="pick-title">Pick words yourself</h2>
+    <p>When the part you need isn’t something Stash recognizes, pick it by hand.</p>
+    <ol class="list-decimal space-y-3 pl-6">
+      <li>Tap a message to loosen it into pieces. Use <strong>Loosen by</strong> to choose words, sentences or lines.</li>
+      <li>Tap pieces, or drag across them, to select them.</li>
+      <li>Tap the count to review the selection. With several pieces, choose <strong>Join with</strong> and check the preview. Then copy, share, save it as one clip, split it into separate clips or add it to a stack.</li>
+    </ol>
+    <p>Picking doesn’t change the original message. On iPad you can drag selected pieces into another app or onto a stack.</p>
+  </section>
+
+  <section id="organize" class="space-y-4" aria-labelledby="organize-title">
+    <h2 id="organize-title">Keep messages for later</h2>
+    <p>Use <strong>Shelve</strong> to keep a message in a stack. Open <strong>Shelf</strong> to browse stacks, or create one with <strong>New stack</strong>. Search finds saved text. <strong>Select clips</strong> lets you copy, share, shelve, join or delete several at once.</p>
+    <p>Screenshots and photos you save are read on your device, so a code in a picture shows up like any other. Turn this off in <strong>Settings → Text in images</strong>.</p>
+    <p><strong>Settings → Keep the tape for</strong> sets how long unorganized messages are kept. Forever is the default. Pinned messages and messages in stacks are always kept.</p>
   </section>
 
   <section id="keyboard" class="space-y-4" aria-labelledby="keyboard-title">
     <h2 id="keyboard-title">Use the Stash keyboard</h2>
     <ol class="list-decimal space-y-3 pl-6">
-      <li>Open iPhone or iPad <strong>Settings → General → Keyboard → Keyboards → Add New Keyboard</strong> and choose Stash.</li>
-      <li>Open Stash in the keyboard list and enable <strong>Allow Full Access</strong> to let it read your saved clips from the app’s shared storage.</li>
-      <li>Open Stash after saving clips, then switch to its keyboard using the globe key in another app.</li>
+      <li>Open <strong>Settings → General → Keyboard → Keyboards → Add New Keyboard</strong> and choose Stash.</li>
+      <li>Tap Stash in the keyboard list and turn on <strong>Allow Full Access</strong>, so the keyboard can read your saved messages from Stash’s shared storage on the device.</li>
+      <li>In any app, switch to the Stash keyboard with the globe key. The details of your latest message appear as buttons: tap one to insert just that value.</li>
     </ol>
-    <p>The keyboard inserts text you select and does not send your typing to a server. Some apps and secure fields do not allow third-party keyboards. See the <a class="underline underline-offset-4" href="/apps/stash/privacy.html#keyboard">keyboard privacy details</a>.</p>
+    <p>The keyboard inserts what you choose and doesn’t send your typing anywhere. Some apps and secure fields don’t allow third-party keyboards. See the <a class="underline underline-offset-4" href="/apps/stash/privacy.html#keyboard">keyboard privacy details</a>.</p>
   </section>
 
-  <section id="sync" class="space-y-4" aria-labelledby="sync-title">
-    <h2 id="sync-title">Stash Plus, sync, and restore</h2>
-    <p>The tape, lifting, stacks, keyboard, and backups stay free. <strong>Stash Plus</strong> is an optional one-time purchase for private iCloud sync and the Paper and Marker app icons. It uses your existing iCloud storage and does not add storage.</p>
-    <p>Open <strong>Settings → Stash Plus</strong> to view the purchase. If you already own it, choose <strong>Restore Purchases</strong> using the same App Store account. A pending, cancelled, or unverified purchase does not unlock Plus. If the product cannot load, use <strong>Reload purchase</strong>. Your local collection remains accessible.</p>
-    <p>Check <strong>Settings → iCloud sync</strong> for sync status. Devices need Plus access, the same iCloud account, an internet connection, and permission to use iCloud. Open Stash on both devices; an initial collection or images may take longer to sync. Purchase ownership and iCloud account availability are separate requirements.</p>
-    <p>If Settings reports local-only storage or an error, keep the app and its data in place and contact support. Signing in alone does not confirm a particular clip has synced.</p>
+  <section id="plus" class="space-y-4" aria-labelledby="plus-title">
+    <h2 id="plus-title">Stash Plus, sync and restore</h2>
+    <p>Everything above is free. <strong>Stash Plus</strong> is an optional one-time purchase for private iCloud sync between your iPhone and iPad, and the Paper and Marker app icons. It uses your existing iCloud storage and doesn’t add storage.</p>
+    <p>Open <strong>Settings → Stash Plus</strong> to buy it. If you already own it, tap <strong>Restore Purchases</strong> with the same App Store account. If the product can’t load, use <strong>Reload purchase</strong>. Your saved messages stay available either way.</p>
+    <p>Check <strong>Settings → iCloud sync</strong> for sync status. Each device needs Stash Plus, the same iCloud account, an internet connection and permission to use iCloud. Open Stash on both devices; the first sync, especially of images, can take a while. If Settings reports local-only storage or an error, leave the app and its data in place and contact support.</p>
   </section>
 
-  <section id="appearance" class="space-y-4" aria-labelledby="appearance-title">
-    <h2 id="appearance-title">Display and app icons</h2>
-    <p>The <strong>Look</strong> section in Settings offers Paper, Slate, and Auto display modes. Open <strong>App icon</strong> to choose the included Slate icon or, with Stash Plus, the Paper and Marker icons.</p>
-  </section>
-
-  <section id="backup" class="space-y-4" aria-labelledby="backup-title">
-    <h2 id="backup-title">Backups and deletion</h2>
-    <p>Open <strong>Settings → Data → Back up and restore</strong> to export your collection before a major change. A backup can contain the text, images, links, and stack details you saved. Store it somewhere you trust.</p>
-    <p>Delete clips in Stash while iCloud sync is working if you want deletions to reach your other devices. Backups and copies shared or saved outside Stash must be deleted separately. Removing the app does not guarantee its iCloud data is deleted.</p>
-  </section>
-
-  <section id="network" class="space-y-4" aria-labelledby="network-title">
-    <h2 id="network-title">Link previews and privacy</h2>
-    <p>Link previews contact the linked website for a title and image and can fail when a website blocks requests or requires sign-in. Use <strong>Settings → Capture and link previews → Load link previews</strong> to turn off automatic loading. Opening links or explicitly requesting a refresh or download still contacts the website.</p>
-    <p>Tokenization and text selection run on your device. You can use them without Apple Intelligence or a cloud AI account.</p>
+  <section id="data" class="space-y-4" aria-labelledby="data-title">
+    <h2 id="data-title">Backups and deletion</h2>
+    <p>Open <strong>Settings → Data → Back up and restore</strong> to export your collection before a big change. A backup can contain the text, images, links and stacks you saved, so keep it somewhere you trust.</p>
+    <p>Delete messages in Stash while iCloud sync is working if you want the deletion to reach your other devices. Backups and copies saved outside Stash must be deleted separately. Removing the app doesn’t guarantee its iCloud data is deleted.</p>
+    <p>Link previews contact the linked website for a title and image. Turn off automatic loading in <strong>Settings → Capture and link previews → Load link previews</strong>.</p>
   </section>
 
   <section id="contact" class="space-y-4" aria-labelledby="contact-title">
     <h2 id="contact-title">Report a problem</h2>
-    <p>Email <a class="underline underline-offset-4" href="mailto:chen.he@icloud.com?subject=Stash%20Support">chen.he@icloud.com</a> with your Stash version and build, device model, system version, steps to reproduce, and any error message.</p>
-    <p><strong>Settings → Privacy and support → Send Feedback</strong> prepares technical details and recent logs for you to review before sending. If Mail is unavailable, use <strong>Copy Debug Info</strong> with your own email app. Remove private text from reports, screenshots, or attachments you choose to share.</p>
+    <p>Email <a class="underline underline-offset-4" href="mailto:chen.he@icloud.com?subject=Stash%20Support">chen.he@icloud.com</a> with your Stash version and build, device model, system version, the steps that cause the problem and any error message. If Stash missed a detail or marked the wrong thing, include a sample of the text with private details changed.</p>
+    <p><strong>Settings → Privacy and support → Send Feedback</strong> prepares technical details and recent logs for you to review before sending. If Mail isn’t set up, use <strong>Copy Debug Info</strong> with your own email app. Remove private text from anything you choose to share.</p>
   </section>
 
-  <p class="text-sm">Last updated: 13 October 2026</p>
+  <p class="text-sm">Last updated: 1 December 2026</p>
 </article>

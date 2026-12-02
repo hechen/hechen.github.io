@@ -64,13 +64,13 @@
   summary: See what you own, build outfits, track every wear, and make more of your wardrobe with private iCloud sync and optional AI assistance.
 - name: Stash
   appStoreId: '6759069165'
-  eyebrow: Clipboard tape
+  eyebrow: Codes, dates & places
   platforms: iPhone · iPad
-  icon: /assets/icons/stash-tape.png
+  icon: /assets/icons/stash-finds.png
   url: /apps/stash/
   privacy: /apps/stash/privacy.html
   support: /apps/stash/support.html
-  summary: Save text, links and images on one tape. Lift just the words or details you need, and keep reusable clips in stacks.
+  summary: Paste a message and Stash lists the code, date, address and tracking number in it, each one tap from Copy, Maps, Calendar or the carrier's page.
 - name: SpendWisely
   appStoreId: '6761079192'
   eyebrow: Personal finance
