@@ -53,7 +53,7 @@ class ProfileViewController: UIViewController {
 
 ### 依赖注入
 
-相对于使用 **ProfileViewController** 通过单例来获取它所需的依赖项，我们要在其初始化方法中将依赖项传入。这里我们是将当前的 User 作为非可选传入的，同样，传入一个 **LogOutService** 来进行登出操作：
+相对于使用 **ProfileViewController** 通过单例来获取它所需的依赖项，我们要在其初始化方法中将依赖项传入。这里我们是将当前的 User 作为非可选传入的，同样，传入一个 **LogOutService** 来进行登出操作：
 
 ``` swift
 class ProfileViewController: UIViewController {

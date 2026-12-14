@@ -36,6 +36,6 @@ view.layer?.backgroundColor = NSColor.blue.cgColor
 
 UIView 自身有一个 backgroundColor 的属性，而在 NSView 中是没有的，你需要做的是设置 View 所包含的 layer 的背景色。而且 layer 是 Optional 的，也就意味着 NSView 默认是不包含 layer 的，所以你还需要设置 wantsLayer 为 true 让 NSView 创建 layer 出来。
 
-在 Apple 的[官方文档](https://developer.apple.com/documentation/appkit/nsview/1483695-wantslayer) 有针对 wantsLayer 的一些说明
+在 Apple 的[官方文档](https://developer.apple.com/documentation/appkit/nsview/1483695-wantslayer) 有针对 wantsLayer 的一些说明
 
 > Setting the value of this property to true turns the view into a layer-backed view—that is, the view uses a CALayer object to manage its rendered content. Creating a layer-backed view implicitly causes the entire view hierarchy under that view to become layer-backed. Thus, the view and all of its subviews (including subviews of subviews) become layer-backed. The default value of this property is false.
