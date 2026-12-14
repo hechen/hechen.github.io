@@ -1,1 +1,19 @@
-{{ define "main" }}<div class="legacy">{{ .Content }}</div>{{ end }}
+{{ define "main" }}
+<div class="legacy">
+  {{- $docs := dict
+    "/apps/lull/support.html" "nightwater/support"
+    "/apps/lull/privacy.html" "nightwater/privacy"
+    "/apps/tensionradar/support.html" "tensionradar/support"
+    "/apps/tensionradar/privacy.html" "tensionradar/privacy"
+    "/apps/tensionradar/how-it-works.html" "tensionradar/how-it-works"
+    "/apps/liftcoach/support.html" "liftcoach/support"
+  -}}
+  {{ with index $docs .RelPermalink }}
+    <aside class="max-w-3xl mx-auto px-6 py-6">
+      This page covers an earlier release.
+      <a class="underline" href="https://hechen.app/apps/{{ . }}/">View the current {{ if hasPrefix . "nightwater/" }}Nightwater{{ else if hasPrefix . "liftcoach/" }}LiftCoach{{ else }}TensionRadar{{ end }} documentation</a>.
+    </aside>
+  {{ end }}
+  {{ .Content }}
+</div>
+{{ end }}

@@ -1,10 +1,25 @@
 {{ define "main" }}{{ if eq .RelPermalink "/apps/" }}
 <div class="frame">
   <header class="page-head">
-    <p class="eyebrow rise"><span>Apps</span><span>{{ len hugo.Data.apps }} in the catalog</span></p>
+    <p class="eyebrow rise"><span>Apps</span><span>{{ len hugo.Data.apps }} projects</span></p>
     <h1 class="rise rise-2">Useful things, <em>carefully</em> made.</h1>
-    <p class="lede rise rise-3">Apps for training, reading, collecting, and everyday tools, alongside browser extensions and a Stream Deck plugin.</p>
+    <p class="lede rise rise-3">From a JSON viewer I use in Safari to a packing list that remembers what I forgot. <a class="text-link" href="/post/a-hand-towel-for-japan/">Read the latest app notes</a>.</p>
   </header>
-  {{ partial "app-catalog.html" . }}
+  {{- $released := where hugo.Data.apps "store" "ne" nil -}}
+  {{- $previews := where hugo.Data.apps "store" "eq" nil -}}
+  <section id="available" aria-labelledby="available-title">
+    <header class="catalog-heading"><h2 id="available-title">Available now <span>{{ len $released }}</span></h2>
+      {{ with $previews }}<a class="text-link" href="#previews">Jump to previews</a>{{ end }}
+    </header>
+    {{ partial "app-catalog.html" $released }}
+  </section>
+  {{ with $previews }}
+  <section id="previews" aria-labelledby="previews-title">
+    <header class="catalog-heading"><h2 id="previews-title">Previews <span>{{ len . }}</span></h2>
+      <a class="text-link" href="#available">Back to downloads</a>
+    </header>
+    {{ partial "app-catalog.html" . }}
+  </section>
+  {{ end }}
 </div>
 {{ else }}<div class="legacy">{{ .Content }}</div>{{ end }}{{ end }}

@@ -6,7 +6,7 @@
 {{- else }}
 {{- $posts := (where site.RegularPages "Section" "post").ByDate.Reverse -}}
 {{- $gear := partial "gear/entries.html" . -}}
-{{- $apps := hugo.Data.apps -}}
+{{- $apps := where hugo.Data.apps "store" "ne" nil -}}
 {{- $featured := where $apps "featured" true -}}
 {{- $rest := slice -}}{{- range $apps }}{{ if not .featured }}{{ $rest = $rest | append . }}{{ end }}{{ end -}}
 {{- $latestPost := index $posts 0 -}}
@@ -32,7 +32,7 @@
       {{- with $latestGear }}
       <a class="status-row" href="{{ .RelPermalink }}"><dt>On the desk</dt><dd>{{ .Title }}</dd><span class="status-when">{{ .Date.Format "Jan 2" }}</span></a>
       {{- end }}
-      <a class="status-row" href="/apps/"><dt>Apps</dt><dd>{{ len $apps }} apps, extensions and plugins</dd><span class="status-when">All</span></a>
+      <a class="status-row" href="/apps/"><dt>Apps</dt><dd>{{ len $apps }} available now</dd><span class="status-when">All</span></a>
       <a class="status-row" href="{{ "post/" | relLangURL }}"><dt>Writing</dt><dd>{{ len $posts }} notes since {{ $firstYear }}</dd><span class="status-when">Archive</span></a>
     </dl>
   </div>
@@ -42,8 +42,8 @@
   <header class="band-head">
     <span class="band-index">01</span>
     <h2 id="apps-title">Apps</h2>
-    <p>Native, private-by-default apps. Built one at a time, looked after for the long run.</p>
-    <a class="text-link" href="/apps/">All {{ len $apps }} apps →</a>
+    <p>These are the apps, extensions and tools you can download today. <a href="/apps/#previews">See what I’m working on</a>.</p>
+    <a class="text-link" href="/apps/">All {{ len hugo.Data.apps }} projects →</a>
   </header>
   <div class="app-feature-grid">
     {{- range $featured }}

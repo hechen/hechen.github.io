@@ -2,37 +2,98 @@
 # Do not publish app prices, internal build numbers, or review/development status.
 # appStoreId is the App Store Connect Apple ID; scripts/release_watch.py watches
 # those apps and opens a blog-post PR for each new App Store release.
+- name: Keeps
+  appStoreId: '6811795155'
+  eyebrow: Belongings, apps & subscriptions
+  platforms: iPhone · iPad · Mac
+  icon: /assets/icons/keeps-2.0.png
+  url: https://hechen.app/apps/keeps/
+  store: https://apps.apple.com/us/app/id6811795155
+  privacy: https://hechen.app/apps/keeps/privacy/
+  support: https://hechen.app/apps/keeps/support/
+  summary: See what each item costs per use. Share a tag with a photo or sticker and choose whether to include the price.
 - name: Structly
   appStoreId: '6753774575'
   eyebrow: JSON viewer & Safari
   platforms: iPhone · iPad · Mac
   icon: /assets/icons/structly.png?v=6c9a24b893bb
   url: /apps/structly/
-  store: https://apps.apple.com/us/app/structly-json-formatter/id6753774575
-  privacy: /apps/structly/privacy.html
-  support: /apps/structly/support.html
-  summary: Browse JSON as a tree, sortable table or formatted source, search keys and values, and format JSON pages in Safari on iPhone, iPad and Mac.
+  store: https://apps.apple.com/us/app/id6753774575
+  privacy: https://hechen.app/apps/structly/privacy/
+  support: https://hechen.app/apps/structly/support/
+  summary: Inspect JSON as a tree, table or formatted text. Open a response in Safari or format the clipboard from Control Center.
   featured: true
 - name: LiftCoach
   appStoreId: '6812929269'
   eyebrow: Health & fitness
-  platforms: iPhone · iPad · Apple Watch
+  platforms: iPhone · iPad · Mac · Apple Watch
   icon: /assets/icons/liftcoach.png?v=191cb94845ba
   url: /apps/liftcoach/
-  store: https://apps.apple.com/app/id6812929269
-  privacy: /apps/liftcoach/privacy.html
-  support: /apps/liftcoach/support.html
-  summary: Plan strength routines, log every set, and see how your training adds up. Live workout stats, muscle maps, exercise demos, and AI coaching help you train with purpose.
+  store: https://apps.apple.com/us/app/id6812929269
+  privacy: https://hechen.app/apps/liftcoach/privacy/
+  support: https://hechen.app/apps/liftcoach/support/
+  summary: Plan a routine on Mac, log each set on iPhone or Apple Watch and look back at your progress on iPad.
   featured: true
-- name: Distill
-  appStoreId: '6759821801'
-  eyebrow: Read later
-  platforms: iPhone · iPad · Mac · Watch
-  icon: /assets/icons/distill.png?v=bbaaf69382e0
-  url: /apps/distill/
-  privacy: /apps/distill/privacy.html
-  support: /apps/distill/support.html
-  summary: Save links, archive full articles, and pull them back later without losing the text.
+- name: TensionRadar
+  appStoreId: '6753273426'
+  eyebrow: Stress & HRV
+  platforms: iPhone · Apple Watch
+  icon: /assets/icons/tensionradar.png?v=22bd46451a21
+  url: /apps/tensionradar/
+  store: https://apps.apple.com/us/app/id6753273426
+  privacy: https://hechen.app/apps/tensionradar/privacy/
+  support: https://hechen.app/apps/tensionradar/support/
+  summary: Compare Apple Watch HRV readings with your own history. Follow a breathing exercise by touch or with spoken cues.
+- name: Wearfolio
+  appStoreId: '6758357191'
+  eyebrow: Wardrobe & outfits
+  platforms: Mac
+  icon: https://hechen.app/assets/icons/wearfolio-mac.png
+  url: /apps/closet/
+  store: https://apps.apple.com/us/app/wearfolio/id6758357191?mt=12
+  privacy: https://hechen.app/apps/wearfolio/privacy/
+  support: https://hechen.app/apps/wearfolio/support/
+  summary: Build outfits, log wears and see your wardrobe on a calendar. The Mac app uses the original design. The iPhone and iPad redesign is a preview.
+- name: Nightwater
+  appStoreId: '6828154533'
+  eyebrow: Snoring & sleep
+  platforms: iPhone · Apple Watch
+  icon: https://hechen.app/assets/icons/nightwater.png
+  url: https://hechen.app/apps/nightwater/
+  store: https://apps.apple.com/us/app/nightwater-snore-recorder/id6828154533
+  privacy: https://hechen.app/apps/nightwater/privacy/
+  support: https://hechen.app/apps/nightwater/support/
+  summary: Replay snoring and sleep-talk clips alongside your sleep stages. Choose how long to keep the audio on your iPhone.
+- name: Restock
+  appStoreId: '6832450132'
+  eyebrow: Groceries
+  platforms: iPhone · iPad · Apple Watch
+  icon: https://hechen.app/assets/icons/restock.png
+  url: https://hechen.app/apps/restock/
+  store: https://apps.apple.com/app/id6832450132
+  privacy: https://hechen.app/apps/restock/privacy/
+  support: https://hechen.app/apps/restock/support/
+  summary: Import a receipt from Files, check what’s running low and tick items off your list on Apple Watch.
+- name: Othersky
+  appStoreId: '6843900764'
+  eyebrow: World time
+  platforms: iPhone · iPad · Apple Watch
+  icon: https://hechen.app/assets/icons/othersky.png
+  url: https://hechen.app/apps/othersky/
+  store: https://apps.apple.com/us/app/othersky-world-time/id6843900764
+  privacy: https://hechen.app/apps/othersky/privacy/
+  support: https://hechen.app/apps/othersky/support/
+  summary: Slide from Seattle to Tokyo time and watch both skies change. Check when daylight saving time will shift the difference.
+- name: Packback
+  appStoreId: '6836643874'
+  eyebrow: Packing lists
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/packback.png
+  url: https://hechen.app/apps/packback/
+  store: https://apps.apple.com/us/app/packback-packing-list/id6836643874
+  privacy: https://hechen.app/apps/packback/privacy/
+  support: https://hechen.app/apps/packback/support/
+  summary: Reuse what you packed on past trips. A packing rule can add a hand towel every time you go to Japan.
 - name: Course Book Builder
   eyebrow: Offline reading
   platforms: Desktop Chrome · EPUB · PDF
@@ -42,99 +103,7 @@
   storeLabel: Chrome Web Store
   privacy: /apps/course-book-builder/privacy.html
   support: /apps/course-book-builder/support.html
-  summary: Collect selected articles and course pages into a local reading library, then export a book with chapters and a table of contents.
-- name: Keeps
-  appStoreId: '6811795155'
-  eyebrow: Belongings, apps & subscriptions
-  platforms: iPhone · iPad · Mac
-  icon: /assets/icons/keeps-2.0.png
-  url: https://getkeepsapp.com/
-  store: https://apps.apple.com/app/id6811795155
-  privacy: /apps/keeps/privacy.html
-  support: /apps/keeps/support.html
-  summary: Keep belongings, apps and subscriptions together, track what each item costs per use, and share illustrated everyday-object stickers in Messages.
-- name: Wearfolio
-  appStoreId: '6758357191'
-  eyebrow: Wardrobe & outfits
-  platforms: iPhone · iPad · Mac
-  icon: /assets/icons/closet.png?v=f3444de55c1c
-  url: /apps/closet/
-  privacy: /apps/closet/privacy.html
-  support: /apps/closet/support.html
-  summary: See what you own, build outfits, track every wear, and make more of your wardrobe with private iCloud sync and optional AI assistance.
-- name: Stash
-  appStoreId: '6759069165'
-  eyebrow: Codes, dates & places
-  platforms: iPhone · iPad
-  icon: /assets/icons/stash-finds.png
-  url: /apps/stash/
-  privacy: /apps/stash/privacy.html
-  support: /apps/stash/support.html
-  summary: Paste a message and Stash lists the code, date, address and tracking number in it, each one tap from Copy, Maps, Calendar or the carrier's page.
-- name: SpendWisely
-  appStoreId: '6761079192'
-  eyebrow: Personal finance
-  platforms: iPhone · iPad
-  icon: /assets/icons/spendwisely.png?v=f8692e52ac3f
-  url: /apps/spendwisely/
-  privacy: /apps/spendwisely/privacy.html
-  support: /apps/spendwisely/support.html
-  summary: Clear spending views and deliberate money tracking without bank-app clutter.
-- name: EatWisely
-  appStoreId: '6759225918'
-  eyebrow: Nutrition
-  platforms: iPhone · iPad · Apple Watch · Mac
-  icon: /assets/icons/eatwisely.png?v=7eb1d7178d79
-  url: /apps/eatwisely/
-  privacy: /apps/eatwisely/privacy.html
-  support: /apps/eatwisely/support.html
-  summary: Log meals with a photo, barcode, or description. Review calories and macros, reuse favorite meals, and follow your nutrition trends.
-- name: TensionRadar
-  appStoreId: '6753273426'
-  eyebrow: Stress & HRV
-  platforms: iPhone · Apple Watch
-  icon: /assets/icons/tensionradar.png?v=22bd46451a21
-  url: /apps/tensionradar/
-  store: https://apps.apple.com/us/app/tensionradar/id6753273426
-  privacy: /apps/tensionradar/privacy.html
-  support: /apps/tensionradar/support.html
-  summary: Explore available Apple Health HRV readings with a character radar, personal history, paced breathing, daily trends and watch complications. Readings describe physiological patterns, not a direct measurement of emotions.
-- name: Lull
-  appStoreId: '6828154533'
-  eyebrow: Sleep tracking
-  platforms: iPhone · Apple Watch
-  icon: /assets/icons/lull.png
-  url: /apps/lull/
-  privacy: /apps/lull/privacy.html
-  support: /apps/lull/support.html
-  summary: Track your sleep and understand it. A smart alarm that wakes you in light sleep, snoring and sleep-talk clips, a morning report and long-term trends. No subscription, no ads.
-- name: TrainInsight
-  appStoreId: '6759210309'
-  url: /apps/traininsight/
-  eyebrow: Training analytics
-  platforms: iPhone · Apple Watch
-  icon: /assets/icons/traininsight.png?v=acfc6224e6db
-  privacy: /apps/traininsight/privacy.html
-  support: /apps/traininsight/support.html
-  summary: Readiness signals and training analytics built around Apple Watch data.
-- name: Puffaloo
-  appStoreId: '6821776370'
-  eyebrow: Puzzle game
-  platforms: iPhone · iPad
-  icon: /assets/icons/puffaloo.png?v=de4ac6a7d9f1
-  url: /apps/puffaloo/
-  privacy: /apps/puffaloo/privacy.html
-  support: /apps/puffaloo/support.html
-  summary: Swap hand-drawn pals, make special pals for bigger combos, and play 36 handcrafted match-3 levels with no ads and no tracking.
-- name: Market Mood
-  appStoreId: '6761278234'
-  eyebrow: Market pulse
-  platforms: iPhone · iPad · Watch
-  icon: /assets/icons/marketmood.png?v=c7ac91995276
-  url: /apps/marketmood/
-  privacy: /apps/marketmood/privacy.html
-  support: /apps/marketmood/support.html
-  summary: A compact macro and crypto sentiment dashboard without the doomscroll.
+  summary: Turn selected articles and course pages into a book you can read offline.
 - name: Stock Price
   eyebrow: Stream Deck plugin
   platforms: macOS · Windows
@@ -145,7 +114,7 @@
   source: https://github.com/hechen/streamdeck-stock-price
   privacy: /apps/stock-price/privacy/
   support: /apps/stock-price/support/
-  summary: Live prices, daily and weekly change, and customizable market colors on a Stream Deck key.
+  summary: Keep live stock prices and market changes on a Stream Deck key.
 - name: Open in Tower
   eyebrow: GitHub shortcut
   platforms: Desktop Chrome · Tower
@@ -155,4 +124,143 @@
   storeLabel: Chrome Web Store
   privacy: /apps/open-in-tower/privacy.html
   support: /apps/open-in-tower/#support
-  summary: Open the GitHub repository you are viewing in your installed Tower Git client. An unofficial shortcut with no tracking.
+  summary: Open the GitHub repository you’re browsing in your Tower Git client.
+- name: Fold Journal
+  appStoreId: '6839810970'
+  eyebrow: iPhone Duo
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/fold-journal.png
+  url: https://hechen.app/apps/fold-journal/
+  store: https://apps.apple.com/us/app/fold-journal/id6839810970
+  privacy: https://hechen.app/apps/fold-journal/privacy/
+  support: https://hechen.app/apps/fold-journal/support/
+  summary: Compare when you open and close your iPhone Duo across two weeks. Inspect the hinge angle, active display and safe areas as you fold.
+- name: Sumimasen
+  appStoreId: '6845048089'
+  eyebrow: Travel phrase cards
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/showclerk.png
+  url: https://hechen.app/apps/showclerk/
+  store: https://apps.apple.com/app/id6845048089
+  privacy: https://hechen.app/apps/showclerk/privacy/
+  support: https://hechen.app/apps/showclerk/support/
+  summary: Show a phrase to a shopkeeper and turn the card so they can reply. The cards work offline. Previously called ShowClerk.
+- name: Stash
+  appStoreId: '6759069165'
+  eyebrow: Codes, dates & places
+  platforms: iPhone · iPad
+  icon: /assets/icons/stash-finds.png
+  url: /apps/stash/
+  privacy: https://hechen.app/apps/stash/privacy/
+  support: https://hechen.app/apps/stash/support/
+  summary: Paste a message and Stash lists the code, date, address and tracking number in it, each one tap from Copy, Maps, Calendar or the carrier’s page.
+- name: Distill
+  appStoreId: '6759821801'
+  eyebrow: Reading & RSS
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/distill-dusk.png
+  url: https://hechen.app/apps/distill/
+  privacy: https://hechen.app/apps/distill/privacy/
+  support: https://hechen.app/apps/distill/support/
+  summary: Follow the sites you trust, get a day’s stories you can finish, and read one of them well, as pages that turn.
+- name: EatWisely
+  appStoreId: '6759225918'
+  eyebrow: Nutrition
+  platforms: iPhone · iPad · Mac · Apple Watch
+  icon: /assets/icons/eatwisely.png?v=7eb1d7178d79
+  url: https://hechen.app/apps/eatwisely/
+  privacy: https://hechen.app/apps/eatwisely/privacy/
+  support: https://hechen.app/apps/eatwisely/support/
+  summary: Log meals with a photo, barcode, or description, and follow your nutrition over time.
+- name: TrainInsight
+  appStoreId: '6759210309'
+  eyebrow: Training analytics
+  platforms: iPhone · Apple Watch
+  icon: /assets/icons/traininsight.png?v=acfc6224e6db
+  url: https://hechen.app/apps/traininsight/
+  privacy: https://hechen.app/apps/traininsight/privacy/
+  support: https://hechen.app/apps/traininsight/support/
+  summary: Look at your readiness and training patterns through your Apple Watch data.
+- name: SpendWisely
+  appStoreId: '6761079192'
+  eyebrow: Personal finance
+  platforms: iPhone · iPad
+  icon: /assets/icons/spendwisely.png?v=f8692e52ac3f
+  url: https://hechen.app/apps/spendwisely/
+  privacy: https://hechen.app/apps/spendwisely/privacy/
+  support: https://hechen.app/apps/spendwisely/support/
+  summary: Keep a clear view of your spending and where your money goes.
+- name: Market Mood
+  appStoreId: '6761278234'
+  eyebrow: Market pulse
+  platforms: iPhone · iPad · Apple Watch
+  icon: /assets/icons/marketmood.png?v=c7ac91995276
+  url: https://hechen.app/apps/marketmood/
+  privacy: https://hechen.app/apps/marketmood/privacy/
+  support: https://hechen.app/apps/marketmood/support/
+  summary: A compact view of macro and crypto market sentiment.
+- name: ShotShelf
+  eyebrow: App screenshots
+  platforms: iPhone · iPad · Mac
+  icon: https://hechen.app/assets/icons/shotshelf.png
+  url: https://hechen.app/apps/shotshelf/
+  privacy: https://hechen.app/apps/shotshelf/privacy/
+  support: https://hechen.app/apps/shotshelf/support/
+  summary: Organize app screenshots and compose release artwork with reusable layouts.
+- name: ReviewBuddy
+  eyebrow: App Store reviews
+  platforms: iPhone · iPad · Mac
+  icon: https://hechen.app/assets/icons/reviewbuddy.png
+  url: https://hechen.app/apps/reviewbuddy/
+  privacy: https://hechen.app/apps/reviewbuddy/privacy/
+  support: https://hechen.app/apps/reviewbuddy/support/
+  summary: Turn App Store reviews into fixes, and follow up with the people who reported them.
+- name: DupeOut
+  eyebrow: Photo cleanup
+  platforms: iPhone
+  icon: https://hechen.app/assets/icons/dupeout.png
+  url: https://hechen.app/apps/dupeout/
+  privacy: https://hechen.app/apps/dupeout/privacy/
+  support: https://hechen.app/apps/dupeout/support/
+  summary: Find duplicate, similar, and damaged photos, then review what to keep.
+- name: Tipoff Calendar
+  eyebrow: Basketball calendar
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/tipoff.png
+  url: https://hechen.app/apps/tipoff/
+  privacy: https://hechen.app/apps/tipoff/privacy/
+  support: https://hechen.app/apps/tipoff/support/
+  summary: Follow NBA teams in a calendar, find matchups, and keep upcoming games close.
+- name: Puffaloo
+  appStoreId: '6821776370'
+  eyebrow: Puzzle game
+  platforms: iPhone · iPad
+  icon: /assets/icons/puffaloo.png?v=de4ac6a7d9f1
+  url: https://hechen.app/apps/puffaloo/
+  privacy: https://hechen.app/apps/puffaloo/privacy/
+  support: https://hechen.app/apps/puffaloo/support/
+  summary: Swap hand-drawn puzzle pals, make matches, and set off playful combos.
+- name: Corners
+  eyebrow: Photo albums
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/corners.png
+  url: https://hechen.app/apps/corners/
+  privacy: https://hechen.app/apps/corners/privacy/
+  support: https://hechen.app/apps/corners/support/
+  summary: A photo album you fill by hand. Slip photos into the pockets one at a time, write beside them, and turn the pages.
+- name: Parked
+  eyebrow: Ambient sound
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/parked.png
+  url: https://hechen.app/apps/parked/
+  privacy: https://hechen.app/apps/parked/privacy/
+  support: https://hechen.app/apps/parked/support/
+  summary: Park a camper in a real place and listen to recordings of rain or snow that match the local weather.
+- name: BeenHere
+  eyebrow: Photo memories
+  platforms: iPhone
+  icon: https://hechen.app/assets/icons/beenhere.png
+  url: https://hechen.app/apps/beenhere/
+  privacy: https://hechen.app/apps/beenhere/privacy/
+  support: https://hechen.app/apps/beenhere/support/
+  summary: Rediscover older photos taken near your current location, and compare a familiar place across different visits. Matching stays on your device.
