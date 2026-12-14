@@ -3,6 +3,7 @@
 {{- $desc := .Description | default .Params.description | default site.Params.description -}}
 {{- $ogImage := .Params.cover.image | default .Params.image -}}
   <meta charset="utf-8">
+  {{ if and .IsHome (eq .Language.Lang "en") }}<meta name="google-site-verification" content="hnAVwzPcqmBESmRJUXQsDU6JqrD6BcV-KgqlVJovbSQ" />{{ end }}
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <title>{{ $title }}</title>
