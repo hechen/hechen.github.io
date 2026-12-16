@@ -688,6 +688,11 @@ a.status-row .status-when::after { content: " →"; color: var(--signal); }
   .primary-nav a { padding: 0 6px; font-size: 13px; }
   .wordmark-dot { display: none; }
 }
+@media (max-width: 380px) {
+  .masthead-inner { flex-wrap: wrap; height: auto; gap: 0; padding-block: 8px; }
+  .primary-nav { order: 1; width: 100%; justify-content: space-between; }
+  .primary-nav a { padding: 0 6px; font-size: 13px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .chen *, .chen *::before, .chen *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

@@ -12,6 +12,8 @@ An order ends in **993** in the response and **992** in a debugging tool. Before
 
 Here’s a complete test case. The ID is made up, so there’s no need to paste a real customer record anywhere.
 
+[Open the sample JSON in Safari](https://hechen.app/apps/structly/order.json) or copy the response below. After enabling Structly, reload the sample to check the formatted view.
+
 ```json
 {"order":9007199254740993}
 ```

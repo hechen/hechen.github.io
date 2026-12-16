@@ -11,6 +11,12 @@ defaultContentLanguageInSubdir = false
 title = "Chen"
 theme = "PaperMod"
 
+# Let Hugo generate the bilingual sitemap index on clean and incremental builds.
+[[module.mounts]]
+  source = "static"
+  target = "static"
+  files = ["! sitemap.xml", "**"]
+
 [languages]
   [languages.en]
     locale = "en-us"

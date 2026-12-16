@@ -12,6 +12,8 @@ tags: ['Structly', 'JSON', 'Safari']
 
 用下面这个虚构的订单号就能复现问题，无须粘贴真实的客户数据。
 
+可以[在 Safari 里打开示例 JSON](https://hechen.app/apps/structly/order.json)，也可以直接复制下面的内容。启用 Structly 扩展后，刷新示例页面就能核对格式化后的数字。
+
 ```json
 {"order":9007199254740993}
 ```
