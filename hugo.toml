@@ -11,7 +11,11 @@ defaultContentLanguageInSubdir = false
 title = "Chen"
 theme = "PaperMod"
 
-# Let Hugo generate the bilingual sitemap index on clean and incremental builds.
+# The published HHKB section and an older standalone file have the same
+# permalink. Keep the section so builds cannot randomly add/remove three tags.
+ignoreFiles = ['(^|/)gear/hhkb-sky-blue-full-key-top-set-stamped[.]md$']
+
+# Keep the legacy static file from overwriting the generated root URL set.
 [[module.mounts]]
   source = "static"
   target = "static"
