@@ -145,6 +145,15 @@
   privacy: https://hechen.app/apps/showclerk/privacy/
   support: https://hechen.app/apps/showclerk/support/
   summary: Show a phrase to a shopkeeper and turn the card so they can reply. The cards work offline. Previously called ShowClerk.
+- name: StoreTrail
+  eyebrow: Apple Store visits
+  platforms: iPhone
+  icon: https://hechen.app/assets/icons/storetrail.png
+  url: https://hechen.app/apps/storetrail/
+  store: https://apps.apple.com/us/app/id6842015443
+  privacy: https://hechen.app/apps/storetrail/privacy/
+  support: https://hechen.app/apps/storetrail/support/
+  summary: Mark the Apple Stores you visit, add photos and replay your trips on a globe.
 - name: Stash
   appStoreId: '6759069165'
   eyebrow: Codes, dates & places
