@@ -89,10 +89,11 @@
   eyebrow: Packing lists
   platforms: iPhone · iPad
   icon: https://hechen.app/assets/icons/packback.png
-  url: https://hechen.app/apps/packback/
+  url: https://getpackback.app/
+  tool: {label: Check your carry-on, url: https://getpackback.app/airlines/}
   store: https://apps.apple.com/us/app/packback-packing-list/id6836643874
-  privacy: https://hechen.app/apps/packback/privacy/
-  support: https://hechen.app/apps/packback/support/
+  privacy: https://getpackback.app/privacy/
+  support: https://getpackback.app/support/
   summary: Reuse what you packed on past trips. A packing rule can add a hand towel every time you go to Japan.
 - name: Course Book Builder
   eyebrow: Offline reading
