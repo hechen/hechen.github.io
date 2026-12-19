@@ -164,12 +164,29 @@
   privacy: https://hechen.app/apps/stash/privacy/
   support: https://hechen.app/apps/stash/support/
   summary: Paste a message and Stash lists the code, date, address and tracking number in it, each one tap from Copy, Maps, Calendar or the carrier’s page.
+- name: Path Atlas
+  appStoreId: '6846485304'
+  eyebrow: GPS journal
+  platforms: iPhone
+  icon: https://hechen.app/assets/icons/path-atlas.png
+  url: https://hechen.app/apps/path-atlas/
+  store: https://apps.apple.com/us/app/id6846485304
+  tool:
+    url: https://hechen.app/apps/path-atlas/#example
+    label: Replay a walk
+  privacy: https://hechen.app/apps/path-atlas/privacy/
+  support: https://hechen.app/apps/path-atlas/support/
+  summary: Record routes in the background, replay a day on the map and bring older trips along with GPX.
 - name: Distill
   appStoreId: '6759821801'
   eyebrow: Reading & RSS
   platforms: iPhone · iPad
   icon: https://hechen.app/assets/icons/distill-dusk.png
   url: https://hechen.app/apps/distill/
+  store: https://apps.apple.com/us/app/id6759821801
+  tool:
+    url: https://hechen.app/apps/distill/#example
+    label: Group stories
   privacy: https://hechen.app/apps/distill/privacy/
   support: https://hechen.app/apps/distill/support/
   summary: Follow the sites you trust, get a day’s stories you can finish, and read one of them well, as pages that turn.
