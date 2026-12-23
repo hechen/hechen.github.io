@@ -11,6 +11,9 @@
   store: https://apps.apple.com/us/app/id6811795155
   privacy: https://hechen.app/apps/keeps/privacy/
   support: https://hechen.app/apps/keeps/support/
+  languages:
+    - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/keeps/}
+    - {lang: zh-Hant, label: 繁體中文, url: https://hechen.app/zh-tw/apps/keeps/}
   summary: See what each item costs per use. Share a tag with a photo or sticker and choose whether to include the price.
 - name: Structly
   appStoreId: '6753774575'
@@ -95,6 +98,17 @@
   privacy: https://getpackback.app/privacy/
   support: https://getpackback.app/support/
   summary: Reuse what you packed on past trips. A packing rule can add a hand towel every time you go to Japan.
+- name: AppBoard
+  eyebrow: App releases
+  platforms: Mac
+  icon: https://hechen.app/assets/icons/appboard.png
+  store: https://hechen.app/apps/appboard/
+  storeLabel: Get AppBoard for Mac
+  privacy: https://hechen.app/apps/appboard/privacy/
+  support: https://hechen.app/apps/appboard/support/
+  languages:
+    - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/appboard/}
+  summary: Check which apps are in review, find expiring TestFlight builds and compare releases with local Git history.
 - name: Course Book Builder
   eyebrow: Offline reading
   platforms: Desktop Chrome · EPUB · PDF
@@ -154,6 +168,11 @@
   store: https://apps.apple.com/us/app/id6842015443
   privacy: https://hechen.app/apps/storetrail/privacy/
   support: https://hechen.app/apps/storetrail/support/
+  languages:
+    - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/storetrail/}
+    - {lang: zh-Hant, label: 繁體中文, url: https://hechen.app/zh-tw/apps/storetrail/}
+    - {lang: ja, label: 日本語, url: https://hechen.app/ja/apps/storetrail/}
+    - {lang: es, label: Español, url: https://hechen.app/es/apps/storetrail/}
   summary: Mark the Apple Stores you visit, add photos and replay your trips on a globe.
 - name: Stash
   appStoreId: '6759069165'
