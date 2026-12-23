@@ -1,0 +1,19 @@
+{{- /* Keep older instructions and policy text available at their original URLs. */ -}}
+{{- if and .File (eq .Section "apps") -}}
+  {{- $kind := .File.ContentBaseName -}}
+  {{- $folder := path.Base (strings.TrimSuffix "/" .File.Dir) -}}
+  {{- if or (eq $kind "support") (eq $kind "privacy") -}}
+    {{- with index hugo.Data.app_guides $folder -}}
+      {{- $url := printf "https://hechen.app/apps/%s/%s/" .slug $kind -}}
+      <aside class="app-guide frame" aria-label="{{ .name }} documentation">
+        <img src="/images/apps/guide-art/{{ .slug }}.svg" alt="" width="180" height="110">
+        <div>
+          <a class="app-guide-title" href="{{ $url }}">Current {{ .name }} {{ if eq $kind "privacy" }}privacy policy{{ else }}support guide{{ end }}</a>
+          <div class="app-guide-topics">
+          {{ range $id, $label := index . $kind }}<a href="{{ $url }}#{{ $id }}">{{ $label }}</a>{{ end }}
+          </div>
+        </div>
+      </aside>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

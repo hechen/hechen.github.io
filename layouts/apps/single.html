@@ -11,7 +11,7 @@
   {{ with index $docs .RelPermalink }}
     <aside class="max-w-3xl mx-auto px-6 py-6">
       This page covers an earlier release.
-      <a class="underline" href="https://hechen.app/apps/{{ . }}/">View the current {{ if hasPrefix . "nightwater/" }}Nightwater{{ else if hasPrefix . "liftcoach/" }}LiftCoach{{ else }}TensionRadar{{ end }} documentation</a>.
+      {{ if hasSuffix . "how-it-works" }}<a class="underline" href="https://hechen.app/apps/{{ . }}/">View the current TensionRadar documentation</a>.{{ end }}
     </aside>
   {{ end }}
   {{ .Content }}

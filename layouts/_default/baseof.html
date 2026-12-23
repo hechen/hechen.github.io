@@ -13,6 +13,7 @@
 <body class="chen">
 {{- partial "header.html" . }}
 <main id="main-content" class="page">
+{{ if eq .Section "apps" }}{{ partial "app-guide.html" . }}{{ end }}
 {{ block "main" . }}{{ .Content }}{{ end }}
 {{- partial "comments.html" . }}
 </main>

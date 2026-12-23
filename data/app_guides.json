@@ -1,0 +1,206 @@
+{
+  "closet": {
+    "name": "Wearfolio",
+    "privacy": {
+      "photos-processing-title": "Photo processing",
+      "storage-sync-title": "Wardrobe storage"
+    },
+    "slug": "wearfolio",
+    "support": {
+      "doc-find-your-backups": "Find backups",
+      "doc-turn-on-wardrobe-sync": "Wardrobe sync"
+    }
+  },
+  "corners": {
+    "name": "Corners",
+    "privacy": {
+      "deleting-title": "Deleting albums",
+      "photos-title": "Choosing photos"
+    },
+    "slug": "corners",
+    "support": {
+      "doc-adding-a-photo": "Add a photo",
+      "doc-writing-a-note-typed-or-by-hand": "Write a note"
+    }
+  },
+  "course-book-builder": {
+    "name": "Course Book Builder",
+    "privacy": {
+      "doc-exports-and-your-controls": "Exports",
+      "doc-tabs-and-website-requests": "Page access"
+    },
+    "slug": "course-book-builder",
+    "support": {
+      "chapters": "Arrange chapters",
+      "format": "EPUB or PDF"
+    }
+  },
+  "distill": {
+    "name": "Distill",
+    "privacy": {
+      "doc-ask": "Using Ask",
+      "doc-what-the-app-fetches": "Publisher requests"
+    },
+    "slug": "distill",
+    "support": {
+      "doc-a-site-won-t-add": "Add a feed",
+      "doc-today-shows-few-stories-or-none": "Missing stories"
+    }
+  },
+  "eatwisely": {
+    "name": "EatWisely",
+    "privacy": {
+      "doc-healthkit": "Health entries",
+      "doc-photo-meal-scans": "Meal photos"
+    },
+    "slug": "eatwisely",
+    "support": {
+      "meal": "Log a meal",
+      "scan": "Check photo scans"
+    }
+  },
+  "keeps": {
+    "name": "Keeps",
+    "privacy": {
+      "policy-2": "iCloud sync",
+      "policy-6": "Order imports"
+    },
+    "slug": "keeps",
+    "support": {
+      "purchase-import": "Import purchases",
+      "sync": "Check sync"
+    }
+  },
+  "liftcoach": {
+    "name": "LiftCoach",
+    "privacy": {
+      "doc-ai-providers": "AI providers",
+      "doc-healthkit-data": "Health access"
+    },
+    "slug": "liftcoach",
+    "support": {
+      "history": "Compare workouts",
+      "record": "Record a set"
+    }
+  },
+  "lull": {
+    "name": "Nightwater",
+    "privacy": {
+      "deleting-title": "Delete clips",
+      "microphone-title": "Sound recording"
+    },
+    "slug": "nightwater",
+    "support": {
+      "doc-no-clips-were-recorded": "Missing clips",
+      "doc-the-alarm-didn-t-ring-out-loud": "Silent alarm"
+    }
+  },
+  "marketmood": {
+    "name": "Market Mood",
+    "privacy": {
+      "doc-notifications": "Local alerts",
+      "doc-what-we-fetch-over-the-network": "Data requests"
+    },
+    "slug": "marketmood",
+    "support": {
+      "alerts": "Check alerts",
+      "indices": "Compare indices"
+    }
+  },
+  "puffaloo": {
+    "name": "Puffaloo",
+    "privacy": {
+      "doc-game-center": "Game Center",
+      "doc-icloud": "Saved progress"
+    },
+    "slug": "puffaloo",
+    "support": {
+      "matches": "Make a match",
+      "progress": "Find your progress"
+    }
+  },
+  "spendwisely": {
+    "name": "SpendWisely",
+    "privacy": {
+      "ai-data": "AI categorization",
+      "bank-data": "Bank connection"
+    },
+    "slug": "spendwisely",
+    "support": {
+      "bank": "Missing transactions",
+      "category": "Review categories"
+    }
+  },
+  "stash": {
+    "name": "Stash",
+    "privacy": {
+      "clipboard-title": "Clipboard access",
+      "keyboard-title": "Keyboard and widgets"
+    },
+    "slug": "stash",
+    "support": {
+      "actions-title": "Use a result",
+      "start-title": "Paste a message"
+    }
+  },
+  "stock-price": {
+    "name": "Stock Price",
+    "privacy": {
+      "doc-local-settings": "Local settings",
+      "doc-market-data-requests": "Quote requests"
+    },
+    "slug": "stock-price",
+    "support": {
+      "key": "Set up a key",
+      "quote": "Missing quote"
+    }
+  },
+  "structly": {
+    "name": "Structly",
+    "privacy": {
+      "doc-in-safari": "Safari access",
+      "doc-in-the-app": "Recent documents"
+    },
+    "slug": "structly",
+    "support": {
+      "setup-guide": "Enable the extension",
+      "test-extension": "Test with JSON"
+    }
+  },
+  "tensionradar": {
+    "name": "TensionRadar",
+    "privacy": {
+      "health-title": "Health data read",
+      "writes-title": "Health data written"
+    },
+    "slug": "tensionradar",
+    "support": {
+      "breathing": "Breathing sessions",
+      "last-reading": "Last reading"
+    }
+  },
+  "tipoff-calendar": {
+    "name": "Tipoff Calendar",
+    "privacy": {
+      "privacy-alerts": "Reminders",
+      "privacy-network": "Schedule requests"
+    },
+    "slug": "tipoff",
+    "support": {
+      "games": "Find a game",
+      "reminders": "Game reminders"
+    }
+  },
+  "traininsight": {
+    "name": "TrainInsight",
+    "privacy": {
+      "doc-exporting-and-sharing": "Exports",
+      "doc-what-traininsight-reads-from-apple-health": "Health records"
+    },
+    "slug": "traininsight",
+    "support": {
+      "sleep": "Check sleep data",
+      "watch": "Check workouts"
+    }
+  }
+}
