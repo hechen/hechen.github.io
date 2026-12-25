@@ -44,4 +44,4 @@ tags: ['Packback', 'Restock', 'Othersky', 'Sumimasen', 'Wearfolio', 'Keeps', 'Fo
 
 我还重做了 [hechen.app](https://hechen.app/)。打开首页，第一句是「Hello, I’m Chen.」。下面放了几个我做的 App，点开就能读到选出来的 App Store 评论。[全部 App](https://hechen.app/#apps) 里，能下载的都排在前面。还有一个 [Stash 的预览](https://hechen.app/apps/stash/)，用来从消息里提取验证码、日期或地址。
 
-最后还是想问问，去某个地方时，你有没有一样每次都要带的东西？欢迎[写信告诉我](mailto:chen.he@icloud.com)。
+最后还是想问问，去某个地方时，你有没有一样每次都要带的东西？欢迎[写信告诉我](mailto:chen.dev@icloud.com)。

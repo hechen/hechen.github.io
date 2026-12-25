@@ -44,4 +44,4 @@ One small change in [LiftCoach](https://apps.apple.com/us/app/liftcoach/id681292
 
 I also redid [hechen.app](https://hechen.app/). The first thing you see now is “Hello, I’m Chen.” Underneath are a few things I’ve built, with selected App Store reviews you can open. [All apps](https://hechen.app/#apps) starts with the ones you can download. There’s a [preview of Stash](https://hechen.app/apps/stash/) there too, for picking a code, a date, or an address out of a message.
 
-If you try Packback, I’d love to hear what you always pack for one particular place. [Write to me](mailto:chen.he@icloud.com).
+If you try Packback, I’d love to hear what you always pack for one particular place. [Write to me](mailto:chen.dev@icloud.com).
