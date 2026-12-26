@@ -19,4 +19,18 @@
       {{- end }}
     {{- end }}
   {{- end }}
+  {{- /* Same-host project sites are published outside the Hugo page tree. */ -}}
+  {{- range hugo.Data.apps }}
+    {{- with .projectPath }}
+      {{- if not (findRE "^/[a-z0-9-]+/$" .) }}
+        {{- errorf "Expected a project root, got %s" . }}
+      {{- end }}
+      {{- $url := absURL . }}
+      {{- if $seen.Get $url }}
+        {{- errorf "Duplicate project sitemap URL %s" $url }}
+      {{- end }}
+      {{- $seen.Set $url "project" }}
+      <url><loc>{{ $url }}</loc></url>
+    {{- end }}
+  {{- end }}
 </urlset>

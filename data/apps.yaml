@@ -99,6 +99,7 @@
   support: https://getpackback.app/support/
   summary: Reuse what you packed on past trips. A packing rule can add a hand towel every time you go to Japan.
 - name: Pixel Desk
+  projectPath: /pixel-desk/
   eyebrow: Pixel displays
   platforms: Mac · Ulanzi TC002
   icon: https://hechen.app/assets/icons/pixel-desk.png
