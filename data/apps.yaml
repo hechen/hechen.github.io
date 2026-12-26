@@ -98,6 +98,19 @@
   privacy: https://getpackback.app/privacy/
   support: https://getpackback.app/support/
   summary: Reuse what you packed on past trips. A packing rule can add a hand towel every time you go to Japan.
+- name: Pixel Desk
+  eyebrow: Pixel displays
+  platforms: Mac · Ulanzi TC002
+  icon: https://hechen.app/assets/icons/pixel-desk.png
+  url: https://hechen.app/apps/pixel-desk/
+  store: https://github.com/hechen/pixel-desk/releases/latest/download/PixelDesk-macOS.zip
+  storeLabel: Download for Mac
+  source: https://github.com/hechen/pixel-desk
+  tool: {label: Try the pixel editor, url: "https://hechen.github.io/pixel-desk/#collection"}
+  support: https://hechen.app/apps/pixel-desk/support/
+  languages:
+    - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/pixel-desk/}
+  summary: Draw a tiny animation on your Mac and send it to a TC002 over Wi-Fi. Keep the original firmware or try the editor without a clock.
 - name: AppBoard
   eyebrow: App releases
   platforms: Mac
