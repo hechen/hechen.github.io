@@ -112,12 +112,29 @@
   languages:
     - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/pixel-desk/}
   summary: Draw a tiny animation on your Mac and send it to a TC002 over Wi-Fi. Keep the original firmware or try the editor without a clock.
+- name: Flaskwork
+  appStoreId: '6851341223'
+  eyebrow: Virtual chemistry lab
+  platforms: iPhone · iPad
+  icon: https://hechen.app/assets/icons/flaskwork.png
+  url: https://hechen.app/apps/flaskwork/
+  store: https://apps.apple.com/us/app/id6851341223
+  privacy: https://hechen.app/apps/flaskwork/privacy/
+  support: https://hechen.app/apps/flaskwork/support/
+  languages:
+    - {lang: zh-Hans, label: 简体中文, url: https://hechen.app/zh-cn/apps/flaskwork/}
+    - {lang: zh-Hant, label: 繁體中文, url: https://hechen.app/zh-tw/apps/flaskwork/}
+    - {lang: ja, label: 日本語, url: https://hechen.app/ja/apps/flaskwork/}
+    - {lang: es, label: Español, url: https://hechen.app/es/apps/flaskwork/}
+    - {lang: fr, label: Français, url: https://hechen.app/fr/apps/flaskwork/}
+    - {lang: de, label: Deutsch, url: https://hechen.app/de/apps/flaskwork/}
+  summary: Explore 56 reactions offline. Watch atoms rearrange, then compare the molecular model with the balanced equation.
 - name: AppBoard
   eyebrow: App releases
   platforms: Mac
   icon: https://hechen.app/assets/icons/appboard.png
   store: https://hechen.app/apps/appboard/
-  storeLabel: Get AppBoard for Mac
+  storeLabel: About AppBoard
   privacy: https://hechen.app/apps/appboard/privacy/
   support: https://hechen.app/apps/appboard/support/
   languages:
