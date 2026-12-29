@@ -50,13 +50,13 @@
 - name: Wearfolio
   appStoreId: '6758357191'
   eyebrow: Wardrobe & outfits
-  platforms: Mac
-  icon: https://hechen.app/assets/icons/wearfolio-mac.png
+  platforms: iPhone · iPad · Mac
+  icon: https://hechen.app/assets/icons/wearfolio-weave.png
   url: /apps/closet/
-  store: https://apps.apple.com/us/app/wearfolio/id6758357191?mt=12
+  store: https://apps.apple.com/us/app/wearfolio/id6758357191
   privacy: https://hechen.app/apps/wearfolio/privacy/
   support: https://hechen.app/apps/wearfolio/support/
-  summary: Build outfits, log wears and see your wardrobe on a calendar. The Mac app uses the original design. The iPhone and iPad redesign is a preview.
+  summary: Start with ten pieces and track a week of outfits. See which clothes you wear most in The Weave on iPhone and iPad.
 - name: Nightwater
   appStoreId: '6828154533'
   eyebrow: Snoring & sleep
