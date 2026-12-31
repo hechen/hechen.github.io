@@ -3,6 +3,7 @@ title: 'Avoiding singletons in Swift'
 slug: 'avoiding-singletons-in-swift'
 date: 2018-07-16T17:34:36+00:00
 draft: false
+aliases: ['/2018/07/16/Avoiding-singletons-in-Swift/']
 categories: ['translation']
 tags: ['animation', 'carthage', 'closure', 'cocoapods', 'ios', 'objective-c', 'optional', 'singleton', 'swift', 'xcode']
 ---

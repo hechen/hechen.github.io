@@ -3,6 +3,7 @@ title: 'Dependency injection using factories in Swift'
 slug: 'dependency-injection-using-factories-in-swift'
 date: 2017-11-19T18:17:15+00:00
 draft: false
+aliases: ['/2017/11/19/Dependency-injection-using-factories-in-Swift/']
 categories: ['ios', 'swift', 'translation']
 tags: ['animation', 'carthage', 'closure', 'cocoapods', 'ios', 'notification', 'objective-c', 'optional', 'swift', 'xcode']
 ---

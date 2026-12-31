@@ -39,7 +39,7 @@ Enter your Apple developer account name (an email address). Choose "Saved to dis
 
 ![Saving the generated CSR file](http://7xilk1.com1.z0.glb.clouddn.com/iosPush%e8%af%81%e4%b9%a62.png)
 
-Now head to the [Apple Developer Center](developer.apple.com) and go to Member Center.
+Now head to the [Apple Developer Center](https://developer.apple.com/) and go to Member Center.
 
 ![Apple Developer Center](http://7xilk1.com1.z0.glb.clouddn.com/iosPush%e8%af%81%e4%b9%a63.png)
 

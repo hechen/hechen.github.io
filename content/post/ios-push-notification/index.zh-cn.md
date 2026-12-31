@@ -39,7 +39,7 @@ APNS，全称为Apple Push Notification service，是苹果通知推送服务中
 
 ![保存生成的CSR文件](http://7xilk1.com1.z0.glb.clouddn.com/iosPush%e8%af%81%e4%b9%a62.png)
 
-然后我们打开[苹果开发者中心](developer.apple.com) 进入 Member Center
+然后我们打开[苹果开发者中心](https://developer.apple.com/) 进入 Member Center
 
 ![苹果开发者中心](http://7xilk1.com1.z0.glb.clouddn.com/iosPush%e8%af%81%e4%b9%a63.png)
 
