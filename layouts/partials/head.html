@@ -12,7 +12,7 @@
   <meta name="author" content="{{ site.Params.author | default site.Title }}">
   {{- with site.Params.keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
-  {{- if .IsTranslated }}
+  {{- if and .IsTranslated (not .IsHome) }}
   {{- range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">{{ end }}
   <link rel="alternate" hreflang="x-default" href="{{ with index (where .AllTranslations "Language.Lang" "en") 0 }}{{ .Permalink }}{{ end }}">
   {{- end }}
@@ -58,3 +58,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1{{ if or (eq .Section "post") (eq .Section "gear") }}&family=Newsreader:ital,opsz,wght@0,6..72,400..650;1,6..72,400..500{{ end }}&display=swap">
 
   {{- partial "extend_head.html" . }}
+
+{{- $person := dict "@type" "Person" "@id" "https://hechen.app/#author" "name" site.Params.author "url" "https://hechen.app/" "sameAs" (slice "https://github.com/hechen") -}}
+{{- if and .IsHome (eq .Language.Lang "en") }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "url" .Permalink "name" site.Title "author" $person | jsonify | safeJS }}</script>
+{{- else if and .IsPage (or (eq .Section "post") (eq .Section "gear")) }}
+{{- $schema := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "inLanguage" .Language.Locale "url" .Permalink "mainEntityOfPage" .Permalink "author" $person -}}
+{{- if not .Date.IsZero }}{{ $schema = merge $schema (dict "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")) }}{{ end -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{- end }}

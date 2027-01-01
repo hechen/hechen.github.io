@@ -1,4 +1,4 @@
-baseURL = "https://hechen.github.io/"
+baseURL = "https://hechen.app/"
 # Bilingual blog. Posts were originally written in Chinese and later
 # translated to English. English is the default language and keeps the
 # existing /post/<slug>/ URLs; the Chinese originals are served under

@@ -24,9 +24,9 @@ Prerequisite: some familiarity with UIBezierPath and UIGestureRecognizer.
 
 You can probably tell from the gif what's going on under the hood. The animation is built on top of UIBezierPath. We create a CAShapeLayer with a bezier path, and as the finger moves across the screen, we move all the control points to drive the animation. Each control point is represented by a visible UIView. The diagrams below illustrate the setup — I've marked the control points in red.
 
-![1\_vAmk8ulHh4OJji\_X35zW4g](media/1_vAmk8ulHh4OJji_X35zW4g.png)
+![1\_vAmk8ulHh4OJji\_X35zW4g](/post/media/1_vAmk8ulHh4OJji_X35zW4g.png)
 
-![1\_ru8KwJ6DZWXgJm1tm\_Sw\_Q](media/1_ru8KwJ6DZWXgJm1tm_Sw_Q.png)
+![1\_ru8KwJ6DZWXgJm1tm\_Sw\_Q](/post/media/1_ru8KwJ6DZWXgJm1tm_Sw_Q.png)
 
 The second image labels each control-point view's variable name (L3, L2, and so on).
 
@@ -86,7 +86,7 @@ A quick rundown of what just happened:
 
 Build and run. You should see something like this:
 
-![1\_XNtBBQ6VX2vU30VxX-5R6](media/1_XNtBBQ6VX2vU30VxX-5R6w.gif)
+![1\_XNtBBQ6VX2vU30VxX-5R6](/post/media/1_XNtBBQ6VX2vU30VxX-5R6w.gif)
 
 Almost what we want — except `shapeLayer`'s height changes with a slight lag (an implicit animation). We don't want that. Before adding `shapeLayer` to the view's sublayers, disable implicit animations for `position`, `bounds`, and `path`:
 
@@ -96,7 +96,7 @@ shapeLayer.actions = ["position" : NSNull(), "bounds" : NSNull(), "path" : NSNul
 
 Run again, and the lag is gone.
 
-![1\_lSWR6zbrMJSVDEvqFAaNAQ](media/1_lSWR6zbrMJSVDEvqFAaNAQ.gif)
+![1\_lSWR6zbrMJSVDEvqFAaNAQ](/post/media/1_lSWR6zbrMJSVDEvqFAaNAQ.gif)
 
 Next, we add the control points (L3, L2, L1, C, R1, R2, R3) and the necessary logic.
 
@@ -276,7 +276,7 @@ shapeLayer.fillColor = UIColor(red: 57/255.0, green: 67/255.0, blue: 89/255.0, a
 
 It should look like this now:
 
-![1\_8IP7zFTjhgZMO6HSR1GETg](media/1_8IP7zFTjhgZMO6HSR1GETg.gif)
+![1\_8IP7zFTjhgZMO6HSR1GETg](/post/media/1_8IP7zFTjhgZMO6HSR1GETg.gif)
 
 The last thing to wire up: the spring-back animation when the finger lifts.
 Step by step:
@@ -366,13 +366,13 @@ We've added a spring animation on UIView so the control points bounce back to th
 
 Run it on a device and enjoy the effect:
 
-![1\_i67gfk96fveNB1yQqj9Lc](media/1_i67gfk96fveNB1yQqj9Lcw.gif)
+![1\_i67gfk96fveNB1yQqj9Lc](/post/media/1_i67gfk96fveNB1yQqj9Lcw.gif)
 
 You probably don't want the red dots in production. Remove the frame/background-colour code for the control-point views from `loadView`.
 
 Run again:
 
-![1\_jsDkgFaoAtyIljyBukq1Ug](media/1_jsDkgFaoAtyIljyBukq1Ug.gif)
+![1\_jsDkgFaoAtyIljyBukq1Ug](/post/media/1_jsDkgFaoAtyIljyBukq1Ug.gif)
 
 Looks great — but in this example we only update the `path`, not the `shapeLayer`'s height. That's not perfect. Fixing it is a good exercise for you. Mess with the frame, path, and any of the variables.
 

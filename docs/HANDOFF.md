@@ -1,5 +1,13 @@
 # hechen.github.io handoff
 
+## Personal site on hechen.app (2026-12-31)
+
+The canonical blog is https://hechen.app/. GitHub Pages serves compatibility documents, media, RSS and the hourly model catalog. Do not configure a Pages custom domain. The tips below about the previous site describe its history.
+
+Before publishing a new post or editing a template, build with the same Hugo extended version and npm steps as CI. Keep dated aliases and comment IDs. From this checkout, run `python3 scripts/personal_site.py export /absolute/current-sites-checkout/content/personal-blog` using a fresh checkout of the existing Rainsill Site. Run the Site build and both routing test scripts there. Publish the Site first and verify the new canonical URLs and sitemap. Only then push the matching changes to master. The final Pages workflow step creates instant HTML redirects and preserves RSS, media and JSON. It cannot update the separate Sites snapshot. Never use a Pages artifact as the input to export.
+
+The exact /zh-cn/ route on the new host belongs to Rainsill. Use /zh-cn/post/ for writing. Product links are reviewed in scripts/product-links.json. Preserve the old Keeps 1.3.1 and Stock Price guides under /guides/. Pixel Desk has its own project site. Existing links to images under /assets/ and the large blog media depend on keeping the GitHub Pages host active.
+
 Last updated 2026-09-25 (America/Los_Angeles). Start here; `AGENTS.md` has the short rules.
 
 ## Where things stand

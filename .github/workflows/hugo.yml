@@ -116,7 +116,7 @@ jobs:
           hugo \
             --gc \
             --minify \
-            --baseURL "https://hechen.github.io/"
+            --baseURL "https://hechen.app/"
       - name: Build Tailwind CSS bundle
         # Phase 2: compile assets/css/main.css → public/css/tailwind.css
         # at build time. The legacy hand-edited HTML pages reference
@@ -124,6 +124,8 @@ jobs:
         # script that fragility-of-Safari was breaking on iPad.
         # Runs AFTER Hugo so it overlays into the same public/ tree.
         run: npm run build:css
+      - name: Publish compatibility pages for the migrated blog
+        run: python3 scripts/personal_site.py pages
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
